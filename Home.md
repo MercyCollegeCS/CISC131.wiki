@@ -9,10 +9,12 @@ The repo includes the source code (Python 3) in my class:
 - [ ] STEM Project: Password Generator (GUI)
 - [ ] Provide more comments
 - [ ] Unit 12 GUI need test in Mac OS and Linux OS
-- 
 
 
 
+
+
+***
 
 2022 - 2023
 
