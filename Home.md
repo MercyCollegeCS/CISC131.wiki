@@ -1,5 +1,5 @@
 # Overview
-This is a Wiki page for CISC131 repo.
+This is a wiki page for CISC131 repo.
 
 # To-do
 The repo includes the source code (Python 3) in my class:
@@ -8,10 +8,14 @@ The repo includes the source code (Python 3) in my class:
 - [ ] STEM Project: Password Generator
     - [x] Major Function
     - [ ] GUI
-- [ ] STEM Project: RockScissorPaper
+- [ ] STEM Project: Rock Scissor Paper
     - [ ] Major Function
-- [ ] STEM Project: VaccinationRecords
-    - [ ] Major Function
+    - [ ] GUI
+- [ ] STEM Project: Vaccination Records
+    - [ ] Data file
+    - [ ] Database
+    - [ ] Connection
+    - [ ] Query
 - [ ] Provide more comments
 - [ ] Unit 12 GUI need test in Mac OS and Linux OS
 
